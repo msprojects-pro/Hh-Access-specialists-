@@ -1,0 +1,6 @@
+{
+  "name": "HH Access Specialists",
+  "description": "Making Your Dreams, Our Masterpiece — Bespoke landscaping, driveways, patios, fencing, artificial grass, and property refurbishment in Kirkby in Ashfield, United Kingdom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
